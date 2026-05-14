@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma | Cafetería de Especialidad</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <header>
+        <div class="top-bar">
+            <div class="container">
+                <div class="horario">
+                    <span>Horario: 08:00 am - 09:00 pm</span>
+                </div>
+                <div class="sociales">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                </div>
+                <div class="ubicacion">
+                    <span>Av. Principal 123, Lima - Perú</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="main-header">
+            <div class="container">
+                <div class="logo">
+                    <img src="imagenes/logo.png" alt="Café Aroma" class="logo-img">
+                    <h1>Café Aroma</h1>
+                    <p>Cafetería de especialidad</p>
+                </div>
+
+                <nav>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </nav>
+
+                <a href="#reservar" class="btn-reservar">Reservar Mesa</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section id="inicio" class="hero">
+            <div class="hero-bg"></div>
+            <div class="container">
+                <div class="hero-content">
+                    <p class="subtitulo">Bienvenidos a Café Aroma</p>
+                    <h2>El mejor café <mark>de especialidad</mark> en Lima</h2>
+                    <div class="botones">
+                        <a href="#menu" class="btn-primario">Ver Menú</a>
+                        <a href="#reservar" class="btn-secundario">Reservar Mesa</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="nosotros" class="nosotros">
+            <div class="container">
+                <div class="nosotros-grid">
+                    <div class="nosotros-texto">
+                        <div class="seccion-titulo">
+                            <p class="subtitulo">Sobre nosotros</p>
+                            <h2>Café <mark>orgánico y fresco</mark> desde 2015</h2>
+                        </div>
+                        <p>En Café Aroma seleccionamos los mejores granos de origen sostenible, tostados en pequeño lote para preservar aromas únicos. <mark>Más de 500 clientes felices</mark> nos respaldan.</p>
+                        <figure class="cita">
+                            <img src="imagenes/comillas.png" alt="Comillas">
+                            <figcaption>"El café es más que una bebida, es una experiencia que conecta personas"</figcaption>
+                        </figure>
+                    </div>
+                    <figure class="nosotros-imagen">
+                        <img src="imagenes/cafe_de_especialidad.jpg" alt="Café de especialidad">
+                        <figcaption>Nuestra barra de café</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="servicios">
+            <div class="container">
+                <div class="seccion-titulo centrado">
+                    <p class="subtitulo">Lo que ofrecemos</p>
+                    <h2>Una experiencia <mark>única</mark> en cada taza</h2>
+                </div>
+                <div class="servicios-grid">
+                    <article class="servicio">
+                        <figure>
+                            <img src="imagenes/cafe_de_especialidad.jpg" alt="Café de especialidad">
+                            <figcaption>Granos seleccionados</figcaption>
+                        </figure>
+                        <h3>Café de Especialidad</h3>
+                        <p>Granos con puntaje superior a 85 puntos SCA, tostión artesanal.</p>
+                        <details>
+                            <summary>Más información</summary>
+                            <p>Trabajamos directamente con productores de Cajamarca y Junín, garantizando comercio justo.</p>
+                        </details>
+                    </article>
+
+                    <article class="servicio">
+                        <figure>
+                            <img src="imagenes/pasteleria.jpg" alt="Pastelería artesanal">
+                            <figcaption>Horneados cada mañana</figcaption>
+                        </figure>
+                        <h3>Pastelería Artesanal</h3>
+                        <p>Croissants, muffins y cheesecakes horneados al amanecer.</p>
+                        <details>
+                            <summary>Más información</summary>
+                            <p>Ingredientes frescos y naturales, sin conservantes ni colorantes artificiales.</p>
+                        </details>
+                    </article>
+
+                    <article class="servicio">
+                        <figure>
+                            <img src="imagenes/ambiente.jpg" alt="Ambiente acogedor">
+                            <figcaption>Diseño acogedor</figcaption>
+                        </figure>
+                        <h3>Ambiente Único</h3>
+                        <p>Espacios diseñados para disfrutar y compartir momentos especiales.</p>
+                        <details>
+                            <summary>Más información</summary>
+                            <p>Wifi gratuito, música ambiental y espacios para trabajar o relajarse.</p>
+                        </details>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="menu" class="menu-principal">
+            <div class="container">
+                <div class="seccion-titulo centrado">
+                    <p class="subtitulo">Nuestro catálogo</p>
+                    <h2>Cafés <mark>más pedidos</mark> por nuestros clientes</h2>
+                </div>
+
+                <div class="menu-grid">
+                    <article class="menu-item">
+                        <figure>
+                            <img src="imagenes/cafe.jpg" alt="Americano">
+                            <figcaption>Café Americano</figcaption>
+                        </figure>
+                        <div class="menu-info">
+                            <h3>Americano</h3>
+                            <p>Expresso con agua caliente, sabor suave y aromático.</p>
+                            <div class="precio">S/ 12.90</div>
+                            <time datetime="2025-05-14">Disponible todo el día</time>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <figure>
+                            <img src="imagenes/cafe.jpg" alt="Espresso">
+                            <figcaption>Café Espresso</figcaption>
+                        </figure>
+                        <div class="menu-info">
+                            <h3>Espresso</h3>
+                            <p>Café puro y concentrado, intenso y de cuerpo completo.</p>
+                            <div class="precio">S/ 9.90</div>
+                            <time datetime="2025-05-14">Disponible todo el día</time>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <figure>
+                            <img src="imagenes/cafe.avif" alt="Cappuccino">
+                            <figcaption>Cappuccino</figcaption>
+                        </figure>
+                        <div class="menu-info">
+                            <h3>Cappuccino</h3>
+                            <p>Expresso, leche vaporizada y abundante espuma.</p>
+                            <div class="precio">S/ 15.90</div>
+                            <time datetime="2025-05-14">Disponible todo el día</time>
+                        </div>
+                    </article>
+
+                    <article class="menu-item">
+                        <figure>
+                            <img src="imagenes/cafe.avif" alt="Latte">
+                            <figcaption>Café Latte</figcaption>
+                        </figure>
+                        <div class="menu-info">
+                            <h3>Latte</h3>
+                            <p>Café suave con mucha leche, perfecto para iniciar el día.</p>
+                            <div class="precio">S/ 14.90</div>
+                            <time datetime="2025-05-14">Disponible todo el día</time>
+                        </div>
+                    </article>
+                </div>
+
+                <aside class="promocion">
+                    <h3>¡Promoción de la semana!</h3>
+                    <p>Lleva 2 cafés y recibe un <mark>postre gratis</mark>. Válido hasta <time datetime="2025-05-20">20 de mayo de 2025</time>.</p>
+                </aside>
+            </div>
+        </section>
+
+        <section id="galeria" class="galeria">
+            <div class="container">
+                <div class="seccion-titulo centrado">
+                    <p class="subtitulo">Nuestros espacios</p>
+                    <h2>Momentos <mark>especiales</mark> en Café Aroma</h2>
+                </div>
+
+                <div class="galeria-grid">
+                    <figure class="galeria-item">
+                        <img src="imagenes/cafe-libro.jpg" alt="Cliente disfrutando café">
+                        <figcaption>Un café, un libro, un momento perfecto</figcaption>
+                    </figure>
+
+                    <figure class="galeria-item">
+                        <img src="imagenes/pasteleria.jpg" alt="Postre artesanal">
+                        <figcaption>Nuestros postres caseros</figcaption>
+                    </figure>
+
+                    <figure class="galeria-item">
+                        <img src="imagenes/ambiente.avif" alt="Interior de la cafetería">
+                        <figcaption>Ambiente acogedor y cálido</figcaption>
+                    </figure>
+
+                    <figure class="galeria-item">
+                        <img src="imagenes/barista" alt="Barista preparando café">
+                        <figcaption>Nuestros baristas expertos</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="testimonios">
+            <div class="container">
+                <div class="seccion-titulo centrado">
+                    <p class="subtitulo">Opiniones reales</p>
+                    <h2>Lo que <mark>dicen de nosotros</mark></h2>
+                </div>
+
+                <div class="testimonios-grid">
+                    <article class="testimonio">
+                        <div class="estrellas">★★★★★</div>
+                        <p>"El mejor café de Lima. El ambiente es espectacular y la atención inmejorable."</p>
+                        <h3>María González</h3>
+                        <p class="cliente-info">Cliente frecuente</p>
+                        <time datetime="2025-04-15">15 de abril de 2025</time>
+                    </article>
+
+                    <article class="testimonio">
+                        <div class="estrellas">★★★★★</div>
+                        <p>"Los postres son increíbles y el café es de la mejor calidad. Volveré siempre."</p>
+                        <h3>Carlos Ruiz</h3>
+                        <p class="cliente-info">Foodie apasionado</p>
+                        <time datetime="2025-05-01">1 de mayo de 2025</time>
+                    </article>
+
+                    <article class="testimonio">
+                        <div class="estrellas">★★★★★</div>
+                        <p>"Un lugar perfecto para trabajar o relajarse. El personal es muy amable."</p>
+                        <h3>Ana Martínez</h3>
+                        <p class="cliente-info">Trabajadora remota</p>
+                        <time datetime="2025-05-10">10 de mayo de 2025</time>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="reservar" class="reservas">
+            <div class="container">
+                <div class="reserva-formulario">
+                    <div class="seccion-titulo centrado">
+                        <p class="subtitulo">Reserva tu mesa</p>
+                        <h2>¡Te <mark>esperamos</mark>!</h2>
+                    </div>
+
+                    <form>
+                        <div class="form-grid">
+                            <div class="campo">
+                                <input type="text" placeholder="Nombre completo">
+                            </div>
+                            <div class="campo">
+                                <input type="email" placeholder="Correo electrónico">
+                            </div>
+                            <div class="campo">
+                                <input type="tel" placeholder="Teléfono">
+                            </div>
+                            <div class="campo">
+                                <select>
+                                    <option>1 persona</option>
+                                    <option>2 personas</option>
+                                    <option>3 personas</option>
+                                    <option>4 personas</option>
+                                    <option>5+ personas</option>
+                                </select>
+                            </div>
+                            <div class="campo">
+                                <input type="date">
+                            </div>
+                            <div class="campo">
+                                <input type="time">
+                            </div>
+                        </div>
+                        <div class="form-boton">
+                            <button type="submit" class="btn-primario">Reservar Mesa</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="numeros">
+            <div class="container">
+                <div class="numeros-grid">
+                    <div class="numero-item">
+                        <div class="numero">500+</div>
+                        <h3>Clientes felices</h3>
+                        <p>Y seguimos creciendo</p>
+                    </div>
+                    <div class="numero-item">
+                        <div class="numero">8</div>
+                        <h3>Años de experiencia</h3>
+                        <p>Desde 2015 sirviendo calidad</p>
+                    </div>
+                    <div class="numero-item">
+                        <div class="numero">15+</div>
+                        <h3>Variedades de café</h3>
+                        <p>Para todos los gustos</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto" class="contacto">
+            <div class="container">
+                <div class="seccion-titulo centrado">
+                    <p class="subtitulo">Contáctanos</p>
+                    <h2>Estamos <mark>ubicados</mark> para ti</h2>
+                </div>
+
+                <div class="contacto-grid">
+                    <div class="contacto-info">
+                        <h3>Dirección</h3>
+                        <p>Av. Principal 123, local 3<br>Lima - Perú</p>
+                        
+                        <h3>Email</h3>
+                        <p>hola@cafearoma.com</p>
+                        
+                        <h3>Teléfono</h3>
+                        <p>+51 987 654 321</p>
+                    </div>
+
+                    <aside class="horarios-atencion">
+                        <h3>Horarios de atención</h3>
+                        <ul>
+                            <li><strong>Lunes a Viernes:</strong> <time datetime="07:00">7:00 am</time> - <time datetime="21:00">9:00 pm</time></li>
+                            <li><strong>Sábados y Domingos:</strong> <time datetime="08:00">8:00 am</time> - <time datetime="20:00">8:00 pm</time></li>
+                        </ul>
+                        <details>
+                            <summary>Información adicional</summary>
+                            <p>Aceptamos todas las tarjetas de crédito y débito. Estacionamiento gratuito para clientes.</p>
+                        </details>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <h3>Café Aroma</h3>
+                    <p>Cafetería de especialidad desde 2015</p>
+                </div>
+                <div>
+                    <h4>Enlaces rápidos</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Síguenos</h4>
+                    <div class="footer-sociales">
+                        <a href="#">Facebook</a>
+                        <a href="#">Instagram</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Café Aroma. Todos los derechos reservados.</p>
+                <p><time datetime="2025-05-14">Última actualización: 14 de mayo de 2025</time></p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
